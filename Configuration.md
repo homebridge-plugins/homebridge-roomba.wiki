@@ -16,7 +16,7 @@ Add the following to your configuration file inside the `platforms` array.
 ```
 
 - ⚠️ The `"platform": "Roomba"` line **must not** be changed
-- Your iRobot account email and password are used to discover each robot's BLID and local password automatically - the plugin then talks to each Roomba directly over your local network. You can instead run `npm run roomba:getpassword` and enter the BLID and password per robot under `devices`.
+- Your iRobot account email and password are used to discover each robot's BLID and local password automatically - the plugin then talks to each Roomba directly over your local network. You can instead run `npx get-roomba-password` and enter the BLID and password per robot under `devices`. Newer j-series robots refuse to hand the password over - see [Common Errors](Common-Errors) for the cloud command that works instead.
 
 ## Optional Settings
 
